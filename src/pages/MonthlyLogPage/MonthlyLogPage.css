@@ -1,0 +1,30 @@
+.month-control { width: 190px; font-size: 13px; font-weight: 700; }
+.month-control input {
+  width: 100%;
+  border: 1px solid #dce2ec;
+  border-radius: 9px;
+  background: white;
+  color: #17233c;
+  padding: 12px 13px;
+  margin: 7px 0 0;
+  outline: none;
+}
+.monthly-log { min-height: 520px; }
+.empty-state { text-align: center; padding: 48px 24px; }
+.empty-state h2 { margin: 0 0 8px; }
+.empty-state p { color: #718096; }
+.log-list { padding: 0 24px; }
+.log-entry { padding: 22px 0; border-bottom: 1px solid #edf0f5; }
+.log-entry:last-child { border-bottom: 0; }
+.log-date { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.status-badge { border-radius: 999px; background: #edf2ff; color: #426ee8; padding: 5px 9px; font-size: 12px; font-weight: 800; }
+.status-badge.completed { background: #e8f6ef; color: #23744f; }
+.status-badge.blocked { background: #fff1f2; color: #ba3d4a; }
+.log-summary { color: #59667a; line-height: 1.6; }
+.log-tasks { background: #f7f9fc; border-radius: 8px; padding: 12px 14px; }
+.log-tasks span { color: #718096; font-size: 12px; font-weight: 800; }
+.log-tasks p { margin: 5px 0 0; white-space: pre-wrap; }
+
+@media (max-width: 780px) {
+  .month-control { width: 100%; }
+}

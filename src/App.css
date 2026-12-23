@@ -1,0 +1,39 @@
+.app-shell header {
+  height: 68px;
+  background: white;
+  border-bottom: 1px solid #e5e9f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4%;
+}
+.header-brand { display: flex; align-items: center; gap: 10px; }
+.profile { display: flex; align-items: center; gap: 14px; font-size: 14px; }
+.text-button { border: 0; background: transparent; color: #426ee8; font-weight: 700; cursor: pointer; }
+.main-nav { display: flex; align-items: center; gap: 4px; }
+.main-nav button {
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #60749a;
+  padding: 9px 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.main-nav button.active { background: #edf2ff; color: #426ee8; }
+.dashboard { max-width: 1180px; margin: 0 auto; padding: 42px 24px; }
+
+@media (max-width: 780px) {
+  .dashboard { padding: 28px 16px; }
+  .profile span { display: none; }
+  .app-shell header {
+    height: auto;
+    min-height: 68px;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .main-nav { order: 3; width: 100%; }
+  .main-nav button { flex: 1; }
+}

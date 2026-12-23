@@ -1,0 +1,35 @@
+.admin-page { min-height: 520px; }
+.export-button { min-height: 42px; padding: 0 16px; }
+.admin-filters { display: grid; grid-template-columns: 190px minmax(220px, 280px); gap: 16px; margin-bottom: 20px; }
+.admin-filters label { display: flex; flex-direction: column; font-size: 13px; font-weight: 700; }
+.admin-filters input, .admin-filters select, .user-management select {
+  width: 100%;
+  border: 1px solid #dce2ec;
+  border-radius: 9px;
+  background: white;
+  color: #17233c;
+  padding: 10px 12px;
+  margin-top: 7px;
+  outline: none;
+}
+.admin-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 22px; }
+.admin-log { min-width: 0; }
+.admin-entry { border-top: 1px solid #edf0f5; padding: 18px 0; }
+.admin-entry-heading { display: flex; justify-content: space-between; gap: 12px; }
+.admin-entry-heading div { display: flex; flex-direction: column; gap: 4px; }
+.admin-entry-heading div span { color: #718096; font-size: 13px; }
+.admin-entry > p { color: #59667a; line-height: 1.6; }
+.admin-tasks { background: #f7f9fc; border-radius: 8px; padding: 10px 12px; }
+.admin-tasks span { color: #718096; font-size: 12px; font-weight: 800; }
+.admin-tasks p { margin: 5px 0 0; white-space: pre-wrap; }
+.user-row { display: grid; grid-template-columns: minmax(0, 1fr) 100px; align-items: center; gap: 12px; border-top: 1px solid #edf0f5; padding: 14px 0; }
+.user-row div { min-width: 0; display: flex; flex-direction: column; }
+.user-row div span { color: #718096; font-size: 12px; overflow: hidden; text-overflow: ellipsis; }
+.user-management select { margin: 0; }
+
+@media (max-width: 780px) {
+  .export-button { width: 100%; margin-top: 8px; }
+  .admin-filters { grid-template-columns: 1fr; }
+  .admin-grid { grid-template-columns: 1fr; }
+  .admin-entry-heading { align-items: flex-start; }
+}
